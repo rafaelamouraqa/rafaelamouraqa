@@ -1,16 +1,37 @@
-## Hi there 👋
+# Olá! Eu sou Rafaela Moura 👋
 
-<!--
-**rafaelamouraqa/rafaelamouraqa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### QA Analyst | Quality Assurance | Software Testing
 
-Here are some ideas to get you started:
+Profissional de Qualidade de Software com experiência em testes de sistemas, validação de funcionalidades, identificação e documentação de defeitos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou aprofundando meus conhecimentos em automação de testes e testes de API, desenvolvendo projetos práticos para aprimorar minhas habilidades.
+
+### 🛠️ Tecnologias e ferramentas
+
+- **Automação:** Cypress, Selenium
+- **Linguagens:** JavaScript, Java
+- **API:** Postman
+- **Banco de dados:** SQL
+- **Versionamento:** Git e GitHub
+
+### 📚 Atualmente estudando
+
+- Automação de testes com Cypress
+- Testes de API
+- JavaScript aplicado a testes
+- Boas práticas de qualidade de software
+
+### 💼 Experiência
+
+- Testes de sistemas e aplicações
+- Validação de funcionalidades
+- Identificação e registro de defeitos
+- Análise de resultados de testes
+
+### 🎯 Objetivo
+
+Compartilhar projetos, estudos e experiências na área de Quality Assurance, demonstrando minha evolução profissional e técnica.
+
+---
+
+⭐ Obrigada por visitar meu perfil!
